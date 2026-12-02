@@ -8,6 +8,7 @@
     "export": "slidev export"
   },
   "dependencies": {
+    "@iconify-vue/devicon": "gitlab:iconify-icons/vue#devicon",
     "@iconify-vue/selfhst": "^1.0.9",
     "@slidev/cli": "^52.16.0",
     "@slidev/theme-default": "latest",
