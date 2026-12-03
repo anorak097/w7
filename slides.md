@@ -45,7 +45,7 @@ color: dark
 <div style="margin-bottom: 10px;">
     <div style="width: 100%; display: flex; box-sizing: border-box;">
         <div style="width: 50%; padding-right: 20px; box-sizing: border-box;">
-            <h2>單板電腦是將一台電腦所需的所有元件都集成在一塊電路板上，通常包括處理器、記憶體、儲存裝置、輸入輸出介面等。<br>來自英國的樹莓派基金會開發的<span style="background:#FFE45E; color:black;">樹莓派 (Raspberry Pi) 就是一款經典的單板電腦</span>。</h2>
+            <h2>單板電腦是將一台電腦所需的所有元件都集成在一塊電路板上，通常包括處理器、記憶體、儲存裝置、輸入輸出介面等。<br>來自英國的樹莓派基金會開發的<span style="background:#FFE45E; color:black;">樹莓派 <logos:raspberry-pi/> (Raspberry Pi) 就是一款經典的單板電腦</span>。</h2>
 		</div>
         <div style="width: 50%; box-sizing: border-box; text-align: center;">
             <img src = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKXYbWgpXWGvjR9KhUxMo-AMxS_DrpoOVYxWYEqBj1RrYF-kLTeAZArUcxfizDw8Pp6lqzGAgQYOvtPGN_c5rfSyNYjr15v1Zm_heNB9xmw0zaYGEwGtwkwIzY1xZwLYfFtKOxXrvc5Hit/s800/computer_single_board.png">
@@ -146,3 +146,177 @@ color: dark
         </div>
 	</div>
 </div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>TonyPi 介紹</span><span style="font-size: 2rem; color: gray;">或是叫 AI 終結者2.0</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 45%; padding-right: 20px; box-sizing: border-box;">
+            <h2>一台<span style="background:#FFE45E; color:black;">以樹莓派 4B (4GB 版本) 為核心的人形機器人</span>，以 <span style="background:#FFE45E; color:black;">16 顆串列匯流排伺服馬達</span>實現 16 <span style="background:#FFE45E; color:black;">自由度 (Degrees of Freedom, DoF)</span> 的肢體動作，並以 2 顆數位伺服馬達控制視訊鏡頭轉動，同時<span style="background:#FFE45E; color:black;">整合馬達擴充板與充電式鋰電池</span>，成為一體化設計。</h2>
+		</div>
+        <div style="width: 55%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/TonyPi_Servos_Control_GUI.png">TonyPi 的伺服馬達控制介面
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>控制方式</span><span style="font-size: 2rem; color: gray;">VNC Viewer</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 45%; padding-right: 20px; box-sizing: border-box;">
+            <h2>VNC Viewer（Virtual Network Computing）是常見的遠端桌面控制工具，可用來遠端操作 TonyPi。<br><br>1. 開機後，連上 TonyPi 的 AP（即 Wi-Fi 名稱，為機體背後貼的編號）<br>2. 連線後，打開 <span style="background:#FFE45E; color:black;">VNC Viewer</span></h2>
+		</div>
+        <div style="width: 55%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/VNC_Viewer.png">VNC Viewer 的遠端桌面控制介面
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>控制方式</span><span style="font-size: 2rem; color: gray;">新增連線</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 45%; padding-right: 20px; box-sizing: border-box;">
+            <h2>1. 打開 VNC Viewer<br>2. 在上方輸入欄填入 IP 位址：<br><span style="background:#FFE45E; color:black;">192.168.149.1</span></h2>
+		</div>
+        <div style="width: 55%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/VNC_Viewer_1.png">新增 VNC Viewer 的連線
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>控制方式</span><span style="font-size: 2rem; color: gray;">連線登入</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 55%; padding-right: 20px; box-sizing: border-box;">
+            <h2>輸入完成後，會出現連線驗證畫面，請依序填入：<br><br>Username：<span style="background:#FFE45E; color:black;">pi</span><br>Password：<span style="background:#FFE45E; color:black;">raspberry</span></h2>
+		</div>
+        <div style="width: 45%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/VNC_Viewer_2.png">樹莓派預設的登入帳號與密碼
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>控制方式</span><span style="font-size: 2rem; color: gray;">連線成功畫面</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>登入成功後，TonyPi 的桌面環境會像這樣。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/TonyPi_Desktop.png">TonyPi 的桌面環境
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: side-title
+side: left
+titlewidth: is-4
+align: rm-lm
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 4rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>動作邏輯</span><span style="font-size: 2rem; color: gray;"></span>
+</h1>
+
+::content::
+
+<div style="width: 100%; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+  <div style="font-size: 1.4rem; font-weight: bold;">每個動作由三個參數定義</div>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%;">
+    <div style="padding: 12px 4px; border-radius: 8px; background: rgba(255,255,255,0.1);">
+      <div style="font-size: 0.9rem; opacity: 0.6;">1</div>
+      <div style="font-size: 1.15rem; font-weight: bold;">伺服馬達編號</div>
+    </div>
+    <div style="padding: 12px 4px; border-radius: 8px; background: rgba(255,255,255,0.1);">
+      <div style="font-size: 0.9rem; opacity: 0.6;">2</div>
+      <div style="font-size: 1.15rem; font-weight: bold;">動作時間</div>
+    </div>
+    <div style="padding: 12px 4px; border-radius: 8px; background: rgba(255,255,255,0.1);">
+      <div style="font-size: 0.9rem; opacity: 0.6;">3</div>
+      <div style="font-size: 1.15rem; font-weight: bold;">結束角度</div>
+    </div>
+  </div>
+  <div style="font-size: 1.6rem; opacity: 0.7;">↓</div>
+  <div style="font-size: 1.4rem; font-weight: bold;">封裝於圖形化使用者介面（GUI）</div>
+  <div style="font-size: 1.6rem; opacity: 0.7;">↓</div>
+  <div style="font-size: 1.4rem; font-weight: bold;">將動作儲存為 .d6a 動作檔，之後只要呼叫檔名，<br>就能讀取並執行一連串動作指令</div>
+</div>
+
+---
+transition: slide-left
+layout: section
+color: dark
+---
+
+<h1 style="font-size: 2.5rem; font-weight: bold;">實作體驗 #1</h1>
+<h1 style="font-size: 5rem; margin-top: 0px; font-weight: bold;">編輯動作</h1>
+<h1 style="font-size: 2.5rem; font-weight: bold;">以動作編輯器編輯一個揮手動作，並取名為Wave_1205.d6a</h1>
