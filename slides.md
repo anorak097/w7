@@ -313,6 +313,109 @@ color: dark
 
 ---
 transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>編輯動作 (Ⅰ)</span><span style="font-size: 2rem; color: gray;">動作調整</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>首先在桌面上找到「動作編輯器」，動作編輯器是將，前面提到的動作參數讀取與編輯做成圖形化介面的圖形使用者介面 (Graphical User Interface, GUI)。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab1-1.png">動作編輯器在桌面上的位置
+		</div>
+	</div>
+</div>
+
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>編輯動作 (Ⅱ)</span><span style="font-size: 2rem; color: gray;">動作調整</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>左鍵點兩次動作編輯器圖示，選擇「在終端機中執行」</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab1-2.png">選擇「在終端機中執行」
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>編輯動作 (Ⅲ)</span><span style="font-size: 2rem; color: gray;">動作調整</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>1.<br>選擇「打開動作文件」</h2>
+            <h2>2.<br>找到「stand.d6a」</h2>
+            <h2>3.<br>選擇「Open」</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab1-3.png">找出原廠預設的動作
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>編輯動作 (Ⅳ)</span><span style="font-size: 2rem; color: gray;">動作調整</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>Index 是代表動作拆分的片段動作編號。<br>Time 是指定動作的執行時間，單位為毫秒。<br>ID: 1~16 分別代表左圖中的 16 個串列匯流排伺服馬達目標角度。</h2><h2>點選下方「運行」執行當前動作</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab1-4.png">操作介面細節
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
 layout: section
 color: dark
 ---
