@@ -423,3 +423,195 @@ color: dark
 <h1 style="font-size: 2.5rem; font-weight: bold;">實作體驗 #1</h1>
 <h1 style="font-size: 5rem; margin-top: 0px; font-weight: bold;">編輯動作</h1>
 <h1 style="font-size: 2.5rem; font-weight: bold;">以動作編輯器編輯一個揮手動作，並取名為Wave_1205.d6a</h1>
+
+---
+transition: slide-left
+layout: side-title
+side: left
+titlewidth: is-4
+align: rm-lm
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 4rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>鏡頭邏輯</span><span style="font-size: 2rem; color: gray;"></span>
+</h1>
+
+::content::
+
+<div style="width: 100%; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+  <div style="font-size: 1.4rem; font-weight: bold;">鏡頭畫面交由 OpenCV 處理</div>
+  <div style="font-size: 1.6rem; opacity: 0.7;">↓</div>
+  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: 100%;">
+    <div style="padding: 14px 8px; border-radius: 8px; background: rgba(255,255,255,0.1);">
+      <div style="font-size: 0.9rem; opacity: 0.6;">功能一</div>
+      <div style="font-size: 1.25rem; font-weight: bold; margin: 4px 0 6px;">顏色辨識</div>
+      <div style="font-size: 1rem;">以不同參數的 Mask<br>篩選出指定顏色</div>
+    </div>
+    <div style="padding: 14px 8px; border-radius: 8px; background: rgba(255,255,255,0.1);">
+      <div style="font-size: 0.9rem; opacity: 0.6;">功能二</div>
+      <div style="font-size: 1.25rem; font-weight: bold; margin: 4px 0 6px;">物件辨識</div>
+      <div style="font-size: 1rem;">以訓練好的視覺模型<br>辨識畫面中的物件</div>
+    </div>
+  </div>
+  <div style="font-size: 1.6rem; opacity: 0.7;">↓</div>
+  <div style="font-size: 1.4rem; font-weight: bold;">依辨識結果驅動伺服馬達，<br>達成追蹤目標的效果</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>視訊鏡頭顏色辨識 (Ⅰ)</span><span style="font-size: 2rem; color: gray;">電腦視覺基礎</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>首先，在桌面上找到「LAB_Tool」。這是一套圖形化介面工具，整合了電腦視覺中的色彩空間轉換與二值化操作，並可控制伺服馬達調整鏡頭角度。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab2-1.png">LAB_Tool 在桌面上的位置
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>視訊鏡頭顏色辨識 (Ⅱ)</span><span style="font-size: 2rem; color: gray;">電腦視覺基礎</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>左鍵點兩次 LAB_Tool 圖示，選擇「在終端機中執行」</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab2-2.png">LAB_Tool 執行方式
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>視訊鏡頭顏色辨識 (Ⅲ)</span><span style="font-size: 2rem; color: gray;">電腦視覺基礎</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>點擊「Connect」按鈕讓程式連接至視訊鏡頭。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab2-3.png">LAB_Tool 鏡頭連線方式
+		</div>
+	</div>
+</div>
+
+
+---
+transition: slide-left
+layout: section
+color: dark
+---
+
+<h1 style="font-size: 2.5rem; font-weight: bold;">實作體驗 #2</h1>
+<h1 style="font-size: 5rem; margin-top: 0px; font-weight: bold;">調整顏色</h1>
+<h1 style="font-size: 2.5rem; font-weight: bold;">拿出紅球並放置於畫面中，調整LAB_Tool中的參數以精確辨識紅色，並儲存。</h1>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>人臉識別並互動 (Ⅰ)</span><span style="font-size: 2rem; color: gray;">邊緣視覺模型</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>首先，在檔案管理程式中找到 home → pi → TonyPi → Functions ，Functions 資料夾是原廠提供的函式庫。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab3-1.png">原廠函式庫的內容
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: top-title
+color: dark
+---
+
+::title::
+
+<h1 style="font-size: 3rem; padding-top: 10px; padding-bottom: 10px; font-weight: bold;  display: flex; justify-content: space-between;">
+   <span>人臉識別並互動 (Ⅱ)</span><span style="font-size: 2rem; color: gray;">邊緣視覺模型</span>
+</h1>
+
+::content::
+
+<div style="margin-bottom: 10px;">
+    <div style="width: 100%; display: flex; box-sizing: border-box;">
+        <div style="width: 30%; padding-right: 20px; box-sizing: border-box;">
+            <h2>在 Functions 資料夾中，找到並開啟「FaceDetect.py」檔案，點擊執行按鈕。</h2>
+		</div>
+        <div style="width: 70%; box-sizing: border-box; text-align: center;">
+            <img src = "./public/lab3-2.png">人臉辨識程式的執行方式
+		</div>
+	</div>
+</div>
+
+---
+transition: slide-left
+layout: section
+color: dark
+---
+
+<h1 style="font-size: 2.5rem; font-weight: bold;">實作體驗 #3</h1>
+<h1 style="font-size: 5rem; margin-top: 0px; font-weight: bold;">改變動作</h1>
+<h1 style="font-size: 2.5rem; font-weight: bold;">在人臉辨識程式中，將「wave」改成「Wave_1205」以改變機器人找到人臉時的動作。</h1>
+
+---
+transition: slide-left
+layout: section
+color: dark
+---
+
+<h1 style="font-size: 2.5rem; font-weight: bold;">實作體驗 #4</h1>
+<h1 style="font-size: 5rem; margin-top: 0px; font-weight: bold;">機器人踢球</h1>
+<h1 style="font-size: 2.5rem; font-weight: bold;">在 Functions 資料夾中，找到並開啟「KickBall.py」檔案，點擊執行按鈕。</h1>
